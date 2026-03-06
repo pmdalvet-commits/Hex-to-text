@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Conversor Hex ↔ Texto</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; }
+  h1 { text-align: center; }
+  textarea { width: 100%; height: 100px; margin-bottom: 10px; font-family: monospace; font-size: 14px; }
+  button { padding: 10px 20px; margin-right: 10px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<h1>Conversor Hex ↔ Texto</h1>
+
+<label for="entrada">Entrada:</label>
+<textarea id="entrada" placeholder="Digite texto ou hex aqui..."></textarea>
+
+<div>
+  <button onclick="textoParaHex()">Texto → Hex</button>
+  <button onclick="hexParaTexto()">Hex → Texto</button>
+  <button onclick="copiarSaida()">Copiar Saída</button>
+</div>
+
+<label for="saida">Saída:</label>
+<textarea id="saida" readonly placeholder="Resultado aparecerá aqui..."></textarea>
+
+<!-- Aqui incluímos o JS externo -->
+<script src="conversor.js"></script>
+
+</body>
+</html>
